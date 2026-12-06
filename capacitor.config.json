@@ -1,1 +1,6 @@
-{"appId":"com.shimul.bizpilot","appName":"BizPilot by Shimul","webDir":"dist","bundledWebRuntime":false}
+{
+  "appId": "com.shimul.mahk",
+  "appName": "MAHK",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
